@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/dashboard_all.html"
+    }
+  ]
+}
